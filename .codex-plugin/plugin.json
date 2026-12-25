@@ -1,0 +1,37 @@
+{
+  "name": "jnbot",
+  "version": "0.1.0",
+  "description": "Run and build Minecraft bots with JNbot: guided plugin writing, automatic debugging and server setup.",
+  "author": {
+    "name": "usserwout",
+    "url": "https://jnbot.app"
+  },
+  "homepage": "https://jnbot.app",
+  "license": "MIT",
+  "keywords": [
+    "minecraft",
+    "bots",
+    "jnbot",
+    "automation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "JNbot",
+    "shortDescription": "Run and build Minecraft bots",
+    "longDescription": "Describe what your Minecraft bots should do, and it is written, tested and fixed in the JNbot app on your computer. JNbot has to be open.",
+    "developerName": "usserwout",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://jnbot.app",
+    "privacyPolicyURL": "https://jnbot.app/privacy",
+    "termsOfServiceURL": "https://jnbot.app/eula",
+    "defaultPrompt": [
+      "Show what my JNbot bots are doing",
+      "Make a JNbot plugin for my bots",
+      "Find out why my JNbot plugin is stuck"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

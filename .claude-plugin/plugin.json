@@ -1,0 +1,13 @@
+{
+  "name": "jnbot",
+  "displayName": "JNbot",
+  "version": "0.1.0",
+  "description": "Run and build Minecraft bots with JNbot: a live bots panel, guided plugin writing and automatic debugging.",
+  "author": { "name": "usserwout" },
+  "homepage": "https://jnbot.app",
+  "privacyPolicyUrl": "https://jnbot.app/privacy",
+  "license": "MIT",
+  "keywords": ["minecraft", "bots", "jnbot", "automation"],
+  "hooks": "./claude/hooks.json",
+  "types": "./types/index.d.ts"
+}

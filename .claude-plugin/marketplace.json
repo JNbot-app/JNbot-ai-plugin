@@ -1,0 +1,8 @@
+{
+  "name": "jnbot-plugins",
+  "description": "JNbot plugins for AI assistants",
+  "owner": { "name": "usserwout" },
+  "plugins": [
+    { "name": "jnbot", "source": "./", "description": "Run and build Minecraft bots with JNbot" }
+  ]
+}

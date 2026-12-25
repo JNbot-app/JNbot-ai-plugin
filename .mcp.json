@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "jnbot": { "type": "http", "url": "https://mcp.jnbot.app/mcp" }
+  }
+}
